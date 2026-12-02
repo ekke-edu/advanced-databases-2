@@ -34,6 +34,34 @@ END;
 -- ellenőrizni, mert órán valami nem stimmelt vele
 
 
+-- összekeverednek a lokális és globális táblákban használt mezőnevek
+-- javítás (lokálisra)
+
+CREATE OR REPLACE TRIGGER trg_szint_naplozas
+AFTER UPDATE OF szint ON befogasok
+FOR EACH ROW
+BEGIN
+    INSERT INTO naplo2 (
+        esemeny_tipus,
+        leiras
+    )
+    VALUES (
+        'SZINTLÉPÉS',
+        'ID: ' || :NEW.befogas_id ||
+        ', Régi szint: ' || :OLD.szint ||
+        ', Új szint: ' || :NEW.szint
+    );
+END;
+/
+
+
+
+
+
+
+
+--------------------------------- innentől HF
+
 
 -- 3. Teszteld a triggert! Írj egy UPDATE utasítást, ami az 1-es azonosítójú befogás szintjét megnöveli 2-vel. Véglegesítsd (COMMIT), majd kérdezd le a naplo tábla tartalmát, hogy látod-e az automatikusan létrejött bejegyzést!
 
