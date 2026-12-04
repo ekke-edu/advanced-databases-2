@@ -115,3 +115,10 @@ END IF;
 END trg_xp_vedelem;
 
 
+
+Teszteld az adatvédelmet! Próbálj meg írni egy UPDATE utasítást, amely Ash Ketchum (id: 1) tapasztalati pontját beállítja -50-re. Figyeld meg a konzolon megjelenő hibaüzenetet, és ellenőrizd egy SELECT-tel, hogy a módosítás valóban nem történt meg!
+
+UPDATE edzok 
+SET tapasztalat_pont = -50 
+where nev = 'Ash Ketchum';
+
