@@ -57,3 +57,21 @@ END LOOP;
 COMMIT;
 DBMS_OUTPUT.PUT_LINE('A Normál típusok buffot kaptak!');
 END;
+
+
+Írj egy eljárást sp_szintlepes néven! Az eljárás paraméterként egy befogás azonosítóját (p_befogas_id) kapja. Növelje meg az adott befogás szintjét 1-gyel! Használd az implicit kurzor SQL%ROWCOUNT attribútumát: ha a módosított sorok száma 0, írja ki a konzolra, hogy "Hiba: Nem létezik ilyen befogás!", egyébként véglegesítse az adatokat és írja ki: "Sikeres szintlépés!"
+
+CREATE OR REPLACE PROCEDURE sp_szintlepes (
+p_befogas_id IN befogasok.befogas_id%TYPE
+) AS
+BEGIN
+UPDATE befogasok
+SET szint = NVL(szint, 0) + 1
+WHERE befogas_id = p_befogas_id;
+IF SQL%ROWCOUNT = 0 THEN
+DBMS_OUTPUT.PUT_LINE('Nem létezik ilyen befogás!');
+ELSE
+COMMIT;
+DBMS_OUTPUT.PUT_LINE('Sikeres szintlépés!');
+END IF;
+END sp_szintlepes;
