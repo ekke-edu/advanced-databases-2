@@ -101,3 +101,17 @@ p_db  := 0;
 END sp_edzo_statisztika;
 
 
+Írj egy trg_xp_vedelem nevű triggert! Ez a trigger az edzok tábla tapasztalat_pont oszlopának frissítése előtt fusson le soronként (BEFORE UPDATE OF tapasztalat_pont ON edzok FOR EACH ROW). Vizsgálja meg az új XP értéket: ha az kisebb mint 0, dobjon egy saját hibaüzenetet és állítsa meg a tranzakciót! (Használd a RAISE_APPLICATION_ERROR beépített eljárást -20001-es hibakóddal).
+
+CREATE OR REPLACE TRIGGER trg_xp_vedelem
+BEFORE UPDATE OF tapasztalat_pont ON edzok
+ FOR EACH ROW
+BEGIN
+IF :NEW.tapasztalat_pont < 0 THEN
+RAISE_APPLICATION_ERROR( -20001, 
+         'Hiba: A tapasztalati pont (XP) nem lehet negatív! Megadott érték: ' || :NEW.tapasztalat_pont
+);
+END IF;
+END trg_xp_vedelem;
+
+
