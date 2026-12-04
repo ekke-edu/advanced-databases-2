@@ -75,3 +75,29 @@ COMMIT;
 DBMS_OUTPUT.PUT_LINE('Sikeres szintlépés!');
 END IF;
 END sp_szintlepes;
+
+
+Készíts egy sp_edzo_statisztika nevű eljárást, amely bemutatja az OUT paraméterek működését! Bemeneti (IN) paraméterként kapjon egy p_edzo_id-t. Kimeneti (OUT) paraméterként adjon vissza két értéket: az edző nevét (p_nev) és a befogott Pokémonjainak számát (p_db). Írj egy névtelen blokkot, ahol változókat deklarálsz, meghívod velük az eljárást, majd kiíratod a kapott értékeket!
+
+
+CREATE OR REPLACE PROCEDURE sp_edzo_statisztika (
+p_edzo_id IN  edzok.edzo_id%TYPE,
+p_nev     OUT edzok.nev%TYPE,
+p_db      OUT NUMBER
+) IS
+BEGIN
+SELECT e.nev,
+COUNT(b.befogas_id)
+INTO p_nev,  p_db
+FROM edzok e
+LEFT JOIN befogasok b ON e.edzo_id = b.edzo_id
+WHERE e.edzo_id = p_edzo_id
+GROUP BY e.nev;
+
+EXCEPTION
+WHEN NO_DATA_FOUND THEN
+p_nev := 'Ismeretlen edző';
+p_db  := 0;
+END sp_edzo_statisztika;
+
+
