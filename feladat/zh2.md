@@ -37,3 +37,23 @@ DBMS_OUTPUT.PUT_LINE('Túl kerek ez a pontszám, valami gyanús!');
 WHEN NO_DATA_FOUND THEN
 DBMS_OUTPUT.PUT_LINE('Nem található 1-es azonosítójú edző.');
 END;
+
+
+Készíts egy kurzort, amely lekérdezi a 'Normál' típusú Pokémonok alap HP-ját (alap_hp) a táblából. Használd a FOR UPDATE záradékot a kurzor deklarációjánál! Iterálj végig a sorokon, és minden érintett Pokémon HP-ját növeld meg 10-zel egy UPDATE utasítás segítségével, amely a WHERE CURRENT OF szerkezetet használja! A blokk végén véglegesítsd a tranzakciót (COMMIT), és írasd ki, hogy "A Normál típusok buffot kaptak!"
+
+
+DECLARE
+CURSOR c_normal_pokemonok IS
+SELECT alap_hp
+FROM pokemonok
+WHERE tipus = 'Normál'
+FOR UPDATE OF alap_hp;
+BEGIN
+FOR r_poke IN c_normal_pokemonok LOOP
+UPDATE pokemonok
+SET alap_hp = NVL(r_poke.alap_hp, 0) + 10
+WHERE CURRENT OF c_normal_pokemonok;
+END LOOP;
+COMMIT;
+DBMS_OUTPUT.PUT_LINE('A Normál típusok buffot kaptak!');
+END;
