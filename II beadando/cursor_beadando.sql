@@ -1,60 +1,71 @@
 --4
 
-CREATE OR REPLACE PROCEDURE sp_szintlepes (p_befogas_id IN NUMBER) AS
+DECLARE
+    v_pokemon_nev VARCHAR2(100);
 BEGIN
-    -- A szint növelés
-    UPDATE befogasok 
-    SET szint = szint + 1 
-    WHERE id = p_befogas_id;
     
-    -- Kurzor SQL%ROWCOUNT attribútumának vizsgálata
-    IF SQL%ROWCOUNT = 0 THEN
-        DBMS_OUTPUT.PUT_LINE('Hiba: Nem létezik ilyen befogás!');
-    ELSE
-        COMMIT;
-        DBMS_OUTPUT.PUT_LINE('Sikeres szintlépés!');
-    END IF;
+    SELECT nev 
+    INTO v_pokemon_nev 
+    FROM pokemonok 
+    WHERE tipus = 'Tűz';
+    
+    DBMS_OUTPUT.PUT_LINE('A Pokémon neve: ' || v_pokemon_nev);
+EXCEPTION
+    WHEN TOO_MANY_ROWS THEN
+        DBMS_OUTPUT.PUT_LINE('Egyszerre több sor is érkezett, használj kurzort!');
 END;
 /
 
 --5
 
--- Eljárás
-CREATE OR REPLACE PROCEDURE sp_edzo_statisztika (
-    p_edzo_id IN NUMBER,
-    p_nev     OUT VARCHAR2,
-    p_db      OUT NUMBER
-) AS
+DECLARE
+    -- Kivetel
+    e_gyanus_pontszam EXCEPTION;
+    
+    v_tapasztalati_pont NUMBER;
 BEGIN
-   
-    SELECT e.nev, COUNT(b.pokemon_id)
-    INTO p_nev, p_db
-    FROM edzok e
-    LEFT JOIN befogasok b ON e.id = b.edzo_id
-    WHERE e.id = p_edzo_id
-    GROUP BY e.nev;
+    -- ID -1 xp beolvasa
+    SELECT tapasztalati_pont 
+    INTO v_tapasztalati_pont 
+    FROM edzok 
+    WHERE id = 1;
+    
+    -- Gyanus
+    IF v_tapasztalati_pont = 1500 THEN
+        RAISE e_gyanus_pontszam;
+    END IF;
+    
+    DBMS_OUTPUT.PUT_LINE('A tapasztalati pont rendben van: ' || v_tapasztalati_pont);
 EXCEPTION
+    WHEN e_gyanus_pontszam THEN
+        DBMS_OUTPUT.PUT_LINE('Túl kerek ez a pontszám, valami gyanús!');
     WHEN NO_DATA_FOUND THEN
-        p_nev := 'Ismeretlen edző';
-        p_db := 0;
+        DBMS_OUTPUT.PUT_LINE('Nincs ilyen azonosítójú edző.');
 END;
 /
 
+--6
 
 DECLARE
-    v_edzo_nev VARCHAR2(100);
-    v_pokemon_db NUMBER;
-    v_keresett_id NUMBER := 1; -- Példaként az 1-es azonosítójú edző
+    -- Kurzor 
+    CURSOR c_normal_pokemon IS
+        SELECT alap_hp 
+        FROM pokemonok 
+        WHERE tipus = 'Normál'
+        FOR UPDATE;
 BEGIN
-    -- Eljárás meghívása (a kimeneti változókat átadjuk OUT paraméterként)
-    sp_edzo_statisztika(
-        p_edzo_id => v_keresett_id,
-        p_nev     => v_edzo_nev,
-        p_db      => v_pokemon_db
-    );
     
-    -- Kiiratas
-    DBMS_OUTPUT.PUT_LINE('Edző neve: ' || v_edzo_nev);
-    DBMS_OUTPUT.PUT_LINE('Befogott Pokémonok száma: ' || v_pokemon_db);
+    FOR r_pokemon IN c_normal_pokemon LOOP
+        -- HP növelése 10-zel
+        UPDATE pokemonok 
+        SET alap_hp = alap_hp + 10 
+        WHERE CURRENT OF c_normal_pokemon;
+    END LOOP;
+    
+    
+    COMMIT;
+    
+    
+    DBMS_OUTPUT.PUT_LINE('A Normál típusok buffot kaptak!');
 END;
 /
