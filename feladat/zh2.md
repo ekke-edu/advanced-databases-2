@@ -9,7 +9,7 @@ SELECT nev
 INTO v_pokemon_nev
 FROM pokemonok
 WHERE tipus = 'Tűz';
-DBMS_OUTPUT.PUT_LINE('v_pokemon_nev);
+DBMS_OUTPUT.PUT_LINE('v_pokemon_nev');
 
 EXCEPTION
     WHEN TOO_MANY_ROWS THEN
