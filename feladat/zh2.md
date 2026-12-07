@@ -69,7 +69,7 @@ UPDATE befogasok
 SET szint = NVL(szint, 0) + 1
 WHERE befogas_id = p_befogas_id;
 IF SQL%ROWCOUNT = 0 THEN
-DBMS_OUTPUT.PUT_LINE('Nem létezik ilyen befogás!');
+DBMS_OUTPUT.PUT_LINE('Hiba: Nem létezik ilyen befogás!');
 ELSE
 COMMIT;
 DBMS_OUTPUT.PUT_LINE('Sikeres szintlépés!');
