@@ -143,5 +143,5 @@ Teszteld az adatvédelmet! Próbálj meg írni egy UPDATE utasítást, amely Ash
 
 UPDATE edzok 
 SET tapasztalat_pont = -50 
-where nev = 'Ash Ketchum';
+where edzo_id = 1;
 
