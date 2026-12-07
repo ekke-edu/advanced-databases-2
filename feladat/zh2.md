@@ -101,6 +101,29 @@ p_db  := 0;
 END sp_edzo_statisztika;
 
 
+A teszt. 
+
+DECLARE
+    
+v_id_1  edzok.edzo_id%TYPE := 1;
+v_nev_1 edzok.nev%TYPE;
+v_db_1  NUMBER;
+
+    
+v_id_2  edzok.edzo_id%TYPE := 2;
+v_nev_2 edzok.nev%TYPE;
+v_db_2  NUMBER;
+BEGIN
+    
+sp_edzo_statisztika(v_id_1, v_nev_1, v_db_1);
+DBMS_OUTPUT.PUT_LINE(v_nev_1 || ' befogott Pokémon db: ' || v_db_1);
+
+sp_edzo_statisztika(v_id_2, v_nev_2, v_db_2);
+DBMS_OUTPUT.PUT_LINE(v_nev_2 || ' befogott Pokémon db: ' || v_db_2);
+END;
+
+
+
 Írj egy trg_xp_vedelem nevű triggert! Ez a trigger az edzok tábla tapasztalat_pont oszlopának frissítése előtt fusson le soronként (BEFORE UPDATE OF tapasztalat_pont ON edzok FOR EACH ROW). Vizsgálja meg az új XP értéket: ha az kisebb mint 0, dobjon egy saját hibaüzenetet és állítsa meg a tranzakciót! (Használd a RAISE_APPLICATION_ERROR beépített eljárást -20001-es hibakóddal).
 
 CREATE OR REPLACE TRIGGER trg_xp_vedelem
