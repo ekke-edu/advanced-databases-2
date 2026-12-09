@@ -1080,8 +1080,30 @@ Zárthelyi dolgozat
 ::default::
 <div class="grid grid-cols-2 gap-8 items-center">
   <div>
-    <p class="opacity-80"><strong>Online ZH alkalmak:</strong> 2026.12.09., 2026.12.16. és 2026.12.23. – online, a Teams-csoportban.</p><p class="opacity-80 mt-3">Feladatok:</p>
-    <img src="/assets/github_instructions/cat.jpg" class="h-[100%] w-full filter" />
+    <p class="opacity-80"> <strong> Általános beadási és ellenőrzési követelmények: </strong> </p>
+    <ul class="space-y-2 opacity-80">
+      <li>A megoldásokat az egyetemi Oracle SQL szerveren, a saját sémádban kell létrehozni és futtatni.</li>
+      <li>A beadáshoz képernyőképeket kell csatolni a sikeres futtatásokról úgy, hogy a képen látszódjon a felhasználónév / kapcsolat (séma), a futtatott kód és a kimenet / eredménytábla is.</li>
+    </ul>
+    <p class="opacity-80">
+      <strong>Online ZH alkalmak Teams-en:</strong>
+    </p>
+    <ul class="space-y-2 opacity-80">
+      <li>2026.12.09. (szerda)</li>
+      <li>2026.12.16. (szerda)</li>
+      <li>2026.12.23. (szerda)</li>
+    </ul>
+  </div>
+  <div>
+    <p class="opacity-80"> <strong>Feladatok:</strong></p>
+    <ol>
+      <li>Első feladat Első feladat Első feladat Első feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladat</li>
+      <li>Második feladat Második feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladat</li>
+      <li>Harmadik feladat</li>
+      <li>Negyedik feladat</li>
+      <li>Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladat</li>
+    </ol>
+    <!-- <img src="/assets/github_instructions/cat.jpg" class="h-[100%] w-full filter" /> -->
   </div>  
 </div>
 
