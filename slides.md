@@ -1108,11 +1108,11 @@ ZH: 2026-12-03
 
 <div>
   <p class="opacity-80"> <strong>Feladatok:</strong></p>
-  <ol class="space-y-1 opacity-80">
+  <ol class="opacity-80">
     <li class="text-sm">Első feladat Első feladat Első feladat Első feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladat</li>
     <li class="text-sm">Második feladat Második feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladat</li>
     <li class="text-sm">Harmadik feladat
-      <ul class="space-y-0.5 opacity-80">
+      <ul class="opacity-80">
         <li class="text-sm"> Első sor </li>
         <li class="text-sm"> Második sor </li>
         <li class="text-sm"> Harmadik sor </li>
