@@ -1114,7 +1114,7 @@ ZH: 2026-12-03
       <ul class="opacity-80">
         <li class="text-xs"> Forrástábla: pokemonok </li>
         <li class="text-xs"> Felhasznált oszlopok: nev, tipus </li>
-        <li class="text-xs"> Kimenet: minden rekordhoz egy sor (pl. Név: <nev> | Típus: <tipus>), üres tábla esetén figyelmeztető üzenet. </li>
+        <li class="text-xs"> Kimenet: minden rekordhoz egy sor (pl. Név: [nev]> | Típus: [tipus]), üres tábla esetén figyelmeztető üzenet. </li>
         <li class="text-xs"> Plusz pont szerzési lehetőség: Hasonlítsd össze az OPEN – FETCH – CLOSE életciklust és a kurzor FOR ciklust! Milyen műveleteket végez el automatikusan a FOR ciklus, amelyeket a másik esetben nekünk kell leprogramoznunk? </li>
       </ul>
     </li>
