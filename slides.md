@@ -1095,7 +1095,9 @@ Zárthelyi dolgozat
       <li>2026.12.23. (szerda)</li>
     </ul>
   </div>
-    <!-- <img src="/assets/github_instructions/cat.jpg" class="h-[100%] w-full filter" /> -->
+  <div>
+    <img src="/assets/github_instructions/cat.jpg" class="h-[100%] w-full filter" /> 
+  </div>
 </div>
 
 ---
