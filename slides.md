@@ -1080,6 +1080,7 @@ Zárthelyi dolgozat
 ::default::
 
 <div class="grid grid-cols-2 gap-8 items-center">
+  <div>
     <p class="opacity-80"> <strong> Általános beadási és ellenőrzési követelmények: </strong> </p>
     <ul class="space-y-2 opacity-80">
       <li>A megoldásokat az egyetemi Oracle SQL szerveren, a saját sémádban kell létrehozni és futtatni.</li>
@@ -1095,7 +1096,6 @@ Zárthelyi dolgozat
     </ul>
   </div>
     <!-- <img src="/assets/github_instructions/cat.jpg" class="h-[100%] w-full filter" /> -->
-  </div>  
 </div>
 
 ---
