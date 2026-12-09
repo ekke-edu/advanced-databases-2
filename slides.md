@@ -1078,6 +1078,7 @@ END;
 ::header::
 Zárthelyi dolgozat
 ::default::
+
 <div class="grid grid-cols-2 gap-8 items-center">
     <p class="opacity-80"> <strong> Általános beadási és ellenőrzési követelmények: </strong> </p>
     <ul class="space-y-2 opacity-80">
@@ -1102,6 +1103,7 @@ Zárthelyi dolgozat
 ::header::
 ZH: 2026-12-03
 ::default::
+
 <div>
   <p class="opacity-80"> <strong>Feladatok:</strong></p>
   <ol>
