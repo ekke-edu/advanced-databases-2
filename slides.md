@@ -1101,3 +1101,23 @@ Zárthelyi dolgozat
 </div>
 
 ---
+
+::header::
+ZH: 2026-12-16
+::default::
+
+<div>
+  <ol class="opacity-80">
+    <li class="text-xs">Első feladat Első feladat Első feladat Első feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladat</li>
+    <li class="text-sm">Második feladat Második feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladat</li>
+    <li class="text-xs">Harmadik feladat
+      <ul class="opacity-80">
+        <li class="text-sm"> Első sor </li>
+        <li class="text-sm"> Második sor </li>
+        <li class="text-sm"> Harmadik sor </li>
+      </ul>
+    </li>
+    <li class="text-sm">Negyedik feladat</li>
+    <li class="text-sm">Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladat</li>
+  </ol>
+</div>
