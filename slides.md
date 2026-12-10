@@ -1089,8 +1089,8 @@ Zárthelyi dolgozat
     <p class="opacity-80">
       <strong>Online ZH alkalmak Teams-en:</strong>
     </p>
-    <ul class="space-y-2 opacity-80">
-      <li>2026.12.09. (szerda)</li>
+    <ul class="space-y-1 opacity-80">
+      <li class="space-y-2 opacity-80 text-xs"><del>2026.12.09. (szerda)</del></li>
       <li>2026.12.16. (szerda)</li>
       <li>2026.12.23. (szerda)</li>
     </ul>
