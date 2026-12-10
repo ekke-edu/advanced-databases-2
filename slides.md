@@ -1112,9 +1112,9 @@ ZH: 2026-12-16
     <li class="text-xs">Második feladat Második feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladat</li>
     <li class="text-xs">Harmadik feladat
       <ul class="opacity-80">
-        <li class="text-sm"> Első sor </li>
-        <li class="text-sm"> Második sor </li>
-        <li class="text-sm"> Harmadik sor </li>
+        <li class="text-xs"> Első sor </li>
+        <li class="text-xs"> Második sor </li>
+        <li class="text-xs"> Harmadik sor </li>
       </ul>
     </li>
     <li class="text-xs">Negyedik feladat</li>
