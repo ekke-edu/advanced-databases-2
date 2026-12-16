@@ -1108,16 +1108,24 @@ ZH: 2026-12-16
 
 <div>
   <ol class="opacity-80">
-    <li class="text-xs">Első feladat Első feladat Első feladat Első feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladatElső feladat Első feladat Első feladat</li>
-    <li class="text-xs">Második feladat Második feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladatMásodik feladat</li>
-    <li class="text-xs">Harmadik feladat
+    <li class="text-xs">Mi a tranzakcióvezérlés lényege Oracle SQL-ben? Ismertesd azt az Oracle sajátosságot, amely során a rendszer automatikusan (implicit módon) zár le tranzakciókat bizonyos utasítások futtatásakor!</li>
+    <li class="text-xs">Mit nevezünk PL/SQL blokknak? Miért nem elegendő önmagában a hagyományos SQL bizonyos feladatok megoldásához? Emelj ki néhány konkrét különbséget példákkal alátámasztva!</li>
+    <li class="text-xs">Készíts egy Oracle PL/SQL anonim blokkot explicit kurzorral, amely bejárja a pokemonok tábla összes rekordját, és DBMS_OUTPUT.PUT_LINE segítségével kiírja az egyes Pokémonok nevét és típusát. Ha a pokemonok tábla üres (nincs benne egyetlen sor sem), a program írjon ki tájékoztató üzenetet (például: 'Nincs megjeleníthető Pokémon a táblában!'), és ne dobjon futásidejű hibát. A kurzor feldolgozását valósítsd meg OPEN – FETCH – CLOSE életciklussal.
       <ul class="opacity-80">
-        <li class="text-xs"> Első sor </li>
-        <li class="text-xs"> Második sor </li>
-        <li class="text-xs"> Harmadik sor </li>
+        <li class="text-xs"> Forrástábla: pokemonok </li>
+        <li class="text-xs"> Felhasznált oszlopok: nev, tipus </li>
+        <li class="text-xs"> Kimenet: minden rekordhoz egy sor (pl. Név: [nev]> | Típus: [tipus]), üres tábla esetén figyelmeztető üzenet. </li>
+        <li class="text-xs"> Plusz pont szerzési lehetőség: Hasonlítsd össze az OPEN – FETCH – CLOSE életciklust és a kurzor FOR ciklust! Milyen műveleteket végez el automatikusan a FOR ciklus, amelyeket a másik esetben nekünk kell leprogramoznunk? </li>
       </ul>
     </li>
-    <li class="text-xs">Negyedik feladat</li>
-    <li class="text-xs">Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladatÖtödik feladat Ötödik feladat Ötödik feladat</li>
+    <li class="text-xs">
+    Készíts egy Oracle PL/SQL tárolt függvényt, amely kiírja a konzolra a Fibonacci-sorozat elemeit a 0. elemtől az n-edik elemig, valamint visszatérési értékként visszaadja a sorozat n-edik elemét! A függvény csak nemnegatív egész számokat fogadhat el. Amennyiben a bemeneti paraméter értéke NULL, negatív szám, vagy nem egész szám (tört), a függvény dobjon egyedi alkalmazásszintű kivételt -20001-es hibakóddal és a következő hibaüzenettel: 'Nemnegatív egész számot adj meg!'. A számítást iteratív módon (ciklussal) valósítsd meg, az elemek kiírásához pedig használd a DBMS_OUTPUT csomagot (vesszővel és szóközzel elválasztva, egy sorban)!
+    <ul class="opacity-80">
+        <li class="text-xs"> Függvény neve: fn_fibonacci </li>
+        <li class="text-xs"> Bemeneti paraméter: p_n (NUMBER típusú) – a keresett elem sorszáma (0-tól indexelve, tehát a 0. elem a 0, az 1. elem az 1). </li>
+        <li class="text-xs"> Visszatérési érték: NUMBER – a sorozat p_n-edik eleme. </li>
+    </ul>
+    </li>
+    <li class="text-xs">Készíts egy triggert trg_szint_naplozas néven, amely AFTER UPDATE fut le. Ha egy Pokémon szintje módosul, szúrjon be egy sort a naplo táblába (SZINTLEPES', edzo_id, regi szint, uj szint).</li>
   </ol>
 </div>
