@@ -1091,8 +1091,8 @@ Zárthelyi dolgozat
     </p>
     <ul class="space-y-1 opacity-80">
       <li class="space-y-2 opacity-80 text-xs"><del>2026.12.09. (szerda)</del></li>
-      <li><del>2026.12.16. (szerda)</del></li>
-      <li>2026.12.23. (szerda)</li>
+      <li class="space-y-2 opacity-80 text-xs"><del>2026.12.16. (szerda)</del></li>
+      <li class="space-y-2 text-xs">2026.12.23. (szerda)</li>
     </ul>
   </div>
 </div>
